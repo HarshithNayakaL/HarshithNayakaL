@@ -10,11 +10,9 @@ These two cover most of what I'm working on.
 
 In active development · private repo · [read the case study](https://harshith-nayaka-l-portfolio.vercel.app/work/openreachout)
 
-Describe who you want to reach in plain words. OpenReachOut researches the web for people who fit, looks up and checks their contact details, and drafts a personal first email to each one.
+An end-to-end outbound product. Describe who you want to reach in plain words, and it researches the web for people who fit, looks up and checks their contact details, drafts a personal first email to each one, and sends from your own Gmail once you confirm.
 
-The mistakes that hurt in outbound are paying for lookups nobody wanted and sending email nobody read. So paid searches run under a spending ceiling you approve first, and no email goes out until you confirm it. When the AI finds a name on a web page, code checks that the name is really there.
-
-**Where it stands:** it runs today as a single-owner workspace. I'm still testing how reliably it fills a list, so I make no accuracy claims yet.
+The mistakes that hurt in outbound are paying for lookups nobody wanted and sending email nobody read. So paid searches run under a spending ceiling you approve first, and sending starts with your go-ahead. When the AI finds a name on a web page, code checks that the name is really there.
 
 **Built with:** Rust compiled to WebAssembly, TypeScript, React, Cloudflare Workers.
 
