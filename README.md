@@ -30,6 +30,16 @@ Then code, not the model, opens the cited pages and marks each claim it checks a
 
 **Built with:** TypeScript, React, Express, Postgres, Gemini, OpenAI Agents API.
 
+## Claude skills
+
+I turn the know-how I keep reusing into skills that Claude can load. All five are open source.
+
+- **[ui-ux-taste](https://github.com/HarshithNayakaL/ui-ux-taste-skill):** shows you real interfaces to react to, then settles on one frontend stack and a wireframe.
+- **[universal-ui-ux](https://github.com/HarshithNayakaL/ui-ux-taste-skill/tree/main/universal-ui-ux):** takes that direction through the build, then audits the result at phone and desktop widths.
+- **[linkedin-boost](https://github.com/HarshithNayakaL/linkedin-algorithm-source):** LinkedIn advice drawn from what LinkedIn Engineering has published, with folklore labelled as folklore.
+- **[x-algorithm-boost](https://github.com/HarshithNayakaL/x-algorithm-source):** audits X accounts and scores posts using weights and filters read from the open-source ranking code.
+- **[humanizer](https://github.com/HarshithNayakaL/humanizer-claude-skill):** scores how human a draft reads and rewrites the parts that sound like AI, without inventing facts.
+
 ## How I build
 
 - **Start with the expensive mistake.** I work out what costs the most when the AI is wrong, and design around that first.
