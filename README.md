@@ -20,13 +20,13 @@ The mistakes that hurt in outbound are paying for lookups nobody wanted and send
 
 ## Octo
 
-Open source · [code](https://github.com/HarshithNayakaL/octo) · [live demo](https://octo-agents.vercel.app) · [case study](https://harshith-nayaka-l-portfolio.vercel.app/work/octo)
+Open source · [code](https://github.com/HarshithNayakaL/octo) · [case study](https://harshith-nayaka-l-portfolio.vercel.app/work/octo)
 
 A research workspace that checks its own citations. Give it a question and it asks what you need, plans the work, sends agents to the web and comes back with a cited report.
 
 Then code, not the model, opens the cited pages and marks each claim it checks as supported, partly supported or not found. You can question the report, ask Octo to argue against it, or refresh it later and see what changed, by typing or by voice.
 
-**Where it stands:** a self-hosted starter for one workspace, not a multi-tenant product. The live demo runs on Google's Gemini. The OpenAI Agents API path is built, but so far tested only against mocked responses.
+**Where it stands:** a self-hosted starter for one workspace, not a multi-tenant product. The hosted version runs on Google's Gemini. The OpenAI Agents API path is built, but so far tested only against mocked responses.
 
 **Built with:** TypeScript, React, Express, Postgres, Gemini, OpenAI Agents API.
 
